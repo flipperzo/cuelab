@@ -1,6 +1,6 @@
 /* service-worker.js: keeps CueLab on the device, so it opens without internet after the first visit.
    It only stores the app itself (the files listed below). Songs and settings are not here: they are in this device's own database (IndexedDB). */
-const VERSION = 'cuelab-f2c3dead03';                       // changes with every new version of the app
+const VERSION = 'cuelab-a42b157ecd';                       // changes with every new version of the app
 const APP = ['./', 'manifest.json'], MORE = ['icon-180.png', 'icon-192.png', 'icon-512.png'];
 const fresh = path => new Request(path, { cache: 'reload' });
 
